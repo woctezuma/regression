@@ -57,10 +57,7 @@ def plot_relevant_vectors(X,
         except IndexError:
             # Implementation of RVR by skrvm: model.relevance_ is not the indices of relevant vectors, so we fix it now!
             X_relevant = model_relevance
-            relevance_vectors_idx = [
-                i for i in range(X.shape[0])
-                if X[i] in X_relevant
-            ]
+            relevance_vectors_idx = np.isin(X.ravel(), np.ravel(X_relevant)).nonzero()[0]
             y_relevant = y[relevance_vectors_idx]
 
         if ax is None:

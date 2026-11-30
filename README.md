@@ -1,19 +1,16 @@
 # Regression
 
-[![Code Quality][codacy-image]][codacy]
-
 This repository contains Python code to perform 1-D regression with:
 -   [Gaussian Process Regression](https://en.wikipedia.org/wiki/Kriging),
 -   [Relevance Vector Machine](https://en.wikipedia.org/wiki/Relevance_vector_machine).
 
 ## Requirements
 
--   Install the latest version of [Python 3.X](https://www.python.org/downloads/).
+-   Install a recent version of [Python 3.X](https://www.python.org/downloads/) (3.10 or later).
 -   Install the required packages:
 
 ```bash
 pip install -r requirements.txt
-pip install https://github.com/JamesRitchie/scikit-rvm/archive/master.zip
 ```
 
 ## Usage
@@ -72,12 +69,3 @@ The results are shown with increasing range of training data
 -   Python module [sklearn-rvm](https://github.com/Mind-the-Pineapple/sklearn-rvm)
 -   Slides about [Relevance Vector Regression](http://lasa.epfl.ch/teaching/lectures/ML_MSc_Advanced/Slides/Lec_IX_NonlinearRegression_Part_I.pdf)
 -   Slides about [Gaussian Process Regression](http://lasa.epfl.ch/teaching/lectures/ML_MSc_Advanced/Slides/Lec_IX_NonlinearRegression_Part_II.pdf)
-
-<!-- Definitions -->
-
-[pyup]: <https://pyup.io/repos/github/woctezuma/regression/>
-[dependency-image]: <https://pyup.io/repos/github/woctezuma/regression/shield.svg>
-[python3-image]: <https://pyup.io/repos/github/woctezuma/regression/python-3-shield.svg>
-
-[codacy]: <https://www.codacy.com/app/woctezuma/regression>
-[codacy-image]: <https://api.codacy.com/project/badge/Grade/9b1dad26ffe64ca98fec83ec1ab69c0e>
